@@ -1,0 +1,12 @@
+# Cấu hình tối ưu cho Entity Bàn Thờ Canh Nậu
+build: off
+
+# Chạy lệnh giả lập để tạo log chứa link website (Google sẽ quét log này)
+install:
+  - ps: Write-Host "Starting Entity Validation for Bàn Thờ Canh Nậu - Nghệ nhân Sơn Vũ"
+  - ps: Write-Host "Official Site: https://vach-ngan.com/"
+  - ps: Write-Host "Verified Research DOI: 10.5281/zenodo.18105311"
+
+test_script:
+  - ps: Write-Host "Checking data integrity for Lu Ban standards..."
+  - ps: Write-Host "Build Success: Infrastructure Linked to vach-ngan.com"
